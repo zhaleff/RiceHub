@@ -26,13 +26,18 @@ Screenshots, color palettes and dotfiles from the community, all in one place.
 
 <!-- RICES:START -->
 
-<p align="center"><b>33</b> setups · <b>9</b> window managers</p>
+<p align="center"><b>34</b> setups · <b>10</b> window managers</p>
 
 <ul>
 <li><a href="#bspwm">bspwm</a>
 <ul>
 <li><a href="#hynduf">HynDuf</a></li>
 <li><a href="#lambbread">LambBread</a></li>
+</ul>
+</li>
+<li><a href="#dwm">dwm</a>
+<ul>
+<li><a href="#tudorioan1">tudorioan1</a></li>
 </ul>
 </li>
 <li><a href="#hyprland">Hyprland</a>
@@ -115,6 +120,13 @@ Screenshots, color palettes and dotfiles from the community, all in one place.
 <p><b>Colourful NixOS rice</b> · <a href="https://github.com/LambBread/my-dotfiles">View repo</a></p>
 <p><i>Dotfiles for the bspwm desktop running on NixOS. Inside you will find the configs that shape the look and the workflow shown in the screenshot, a good starting point to study, remix and make your own.</i></p>
 <p><a href="https://ricehubx.vercel.app/rice/anonymous-colourful-nixos-rice-504fra"><img src="https://i.ibb.co/PsSrdqjr/dd68ce7d-40e2-40e3-a230-ded66f96c4d1-thumb.webp" width="100%" alt="LambBread"></a></p>
+
+## dwm
+
+### tudorioan1
+<p><b>dwm Minimal Desktop</b> · <a href="https://github.com/tudorioan1/dwm-tudor">View repo</a></p>
+<p>A complete, pre-configured dwm desktop environment for Linux. Features 15+ themes, Polybar, GTK3 Control Center, wallpaper picker, window animations, power management and automated installers for Arch, Debian, Fedora and openSUSE.</p>
+<p><a href="https://ricehubx.vercel.app/rice/tudorioan1-dwm-minimal-desktop-riq3bl"><img src="https://i.ibb.co/HD2pq6p7/IMG-4813.png" width="100%" alt="tudorioan1"></a></p>
 
 ## Hyprland
 
